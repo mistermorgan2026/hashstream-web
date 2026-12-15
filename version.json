@@ -1,0 +1,7 @@
+{
+  "version": "4.1.4",
+  "versionCode": 224,
+  "downloadUrl": "https://github.com/cinema-vault/cinema-releases/releases/latest/download/Cinema.apk",
+  "releaseNotes": "Cinema v4.1.4: Fixed 3 download servers (HDHub4u, 4KHDHub, MoviesDrive), pure transparent frosted glass header, full screen rotation support, optimized lightweight APK size, and in-app background updater."
+}
+

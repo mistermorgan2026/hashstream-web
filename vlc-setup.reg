@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\vlc]
+@="URL:VLC Protocol"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\vlc\shell]
+
+[HKEY_CURRENT_USER\Software\Classes\vlc\shell\open]
+
+[HKEY_CURRENT_USER\Software\Classes\vlc\shell\open\command]
+@="powershell.exe -WindowStyle Hidden -NoProfile -Command \"$raw = '%1'; $u = [System.Uri]::UnescapeDataString($raw.Trim('\\\"\\'')) -replace '^vlc:/*\\s*', '' -replace '^(https?):?/*(?=[^/])', '$1://'; $v = (Get-ItemProperty 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\App Paths\\vlc.exe' -ErrorAction SilentlyContinue).'(default)'; if (-not $v) { $v = (Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\vlc.exe' -ErrorAction SilentlyContinue).'(default)' }; if (-not $v) { $v = 'vlc.exe' }; Start-Process $v -ArgumentList ('\\\"' + $u + '\\\"')\""

@@ -1,0 +1,47 @@
+# Strict Anti-Scraper & Bot Blocking Rules for Cinema
+User-agent: *
+Disallow: /api/
+Disallow: /movie/
+Disallow: /show/
+Disallow: /anime/
+Disallow: /stream/
+Disallow: /player/
+Disallow: /*?*
+Disallow: /assets/*.map
+
+# Explicitly Block AI and Aggressive Scraping Crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
